@@ -29,7 +29,7 @@ const Booking = () => {
 
     setTimeout(() => {
       setLoading(false)
-      setStatus("Booking sent successfully 🚀")
+      setStatus("Booking sent successfully")
 
       setForm({
         name: "",
